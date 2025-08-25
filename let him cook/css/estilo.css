@@ -1,0 +1,47 @@
+*{
+    margin:0;
+}
+body{
+    background-color: lightgrey;
+    overflow: hidden;
+    
+}
+h2{
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+ul li {
+    display: inline;
+    margin: 10px;
+    align-self: center;
+    
+}
+a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+header{
+    background-color: black;
+}
+#banner{
+    display: block;
+    margin: auto;
+}
+p{
+    font-size: 17px;
+}
+.direitos{
+    color: black;
+}
+footer{
+    display: flex;
+    transform: translate(66vh, 20vw)
+
+}
+#professor{
+    position: absolute;
+    bottom:200px;
+    border-radius: 500px;
+    right: 70px ;
+}

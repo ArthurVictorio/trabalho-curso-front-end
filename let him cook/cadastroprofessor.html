@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro_professor</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    
+    <script types="text?javascript" src="codico.js"></script>
+</head>
+<body>
+    
+        <h2>CADASTRO DE PROFESSOR</h2>
+        
+    <hr>
+
+    <p>
+
+        preencha os dados do(a) professor(a):
+
+    </p>
+    
+    <fieldse>
+
+        <legend>CADASTRO DO PROFESSOR</legend>
+
+        <for name="formprofessor" method="=post" action="#">
+
+            <label for="professor">Nome do professor</label>
+            <input type="text" id="Professor "name="Professor" style="width: 310px;" required> 
+            <br>
+            <br>
+            <label for="date">DATA DE NASCIMENTO:</label>
+            <input type="date" id="data" name="data" required>
+            <br>
+            <br>
+            <label for="Sexo":>Sexo</label> 
+            <input type="radio" id="Masculino" name="sexo" value="Masculino">
+            <label for="Masculino">Masculino</label>
+            
+            <input type="radio" id="Feminino" name="sexo" value="Feminino">
+            <label for="Feminino">Feminino</label>
+            <br>
+            <br>
+
+            <!-- CPF -->
+            <label for="cpf">CPF: *</label>
+            <input type="text" id="CPF" name="CPF" placeholder="###.###.###-##" autocomplete="off" style="width: 110px;" data-mask="CPF" oninput="mascara(this)" required> <br>
+			<!--A tag <small> no HTML é usada para indicar texto em menor destaque -->
+            <small>(Sem espaços, pontos ou traços)</small>
+            <br>
+            <br>
+            
+            <!-- Endereço -->
+            <label for="endereco">Endereço:</label><br>
+            <input type="text" id="Endereco" name="Endereco" style="width: 310px;"> 
+            <br>
+            <br>
+
+            <!-- Complemento -->
+            <label for="complemento">Complemento:</label><br>
+            <input type="text" id="Complemento" name="Complemento" style="width: 310px;"> 
+            <br>
+            <br>
+
+            <!-- CEP -->
+            <label for="CEP">CEP:</label>
+            <input type="text" id="CEP" name="CEP" placeholder="#####-###" autocomplete="off" style="width: 80px;" data-mask="CEP" oninput="mascara(this)"> 
+            <br>
+            <br>
+
+            <!-- Bairro -->
+            <label for="Bairro">Bairro:</label><br>
+            <input type="text" id="Bairro" name="Bairro" style="width: 310px;"> 
+            <br>
+            <br>
+
+            <!-- Cidade -->
+            <label for="cidade">Cidade:</label><br>
+            <input type="text" id="cidade" name="cidade" style="width: 310px;"> 
+            <br>
+            <br>
+
+            <!-- Estado -->
+            <label for="estado">Estado:</label>
+            <select name="estado" id="estado" required>
+                <option value="">Selecione o estado:</option>
+                <option value="ac">Acre</option>
+                <option value="al">Alagoas</option>
+                <option value="ap">Amapá</option>
+                <option value="am">Amazonas</option>
+                <option value="ba">Bahia</option>
+                <option value="ce">Ceará</option>
+                <option value="df">Distrito Federal</option>
+                <option value="es">Espírito Santo</option>
+                <option value="go">Goiás</option>
+                <option value="ma">Maranhão</option>
+                <option value="ms">Mato Grosso do Sul</option>
+                <option value="mt">Mato Grosso</option>
+                <option value="mg">Minas Gerais</option>
+                <option value="pa">Pará</option>
+                <option value="pb">Paraíba</option>
+                <option value="pr">Paraná</option>
+                <option value="pe">Pernambuco</option>
+                <option value="pi">Piauí</option>
+                <option value="rj">Rio de Janeiro</option>
+                <option value="rn">Rio Grande do Norte</option>
+                <option value="rs">Rio Grande do Sul</option>
+                <option value="ro">Rondônia</option>
+                <option value="rr">Roraima</option>
+                <option value="sc">Santa Catarina</option>
+                <option value="sp">São Paulo</option>
+                <option value="se">Sergipe</option>
+                <option value="to">Tocantins</option>
+            </select>
+            <br>
+            <br>
+
+            <!-- Telefone -->
+            <label for="telefone">Telefone:</label>
+            <input type="text" id="telefone" name="telefone" placeholder="(##) #####-####" autocomplete="off" style="width: 110px;" data-mask="cel" oninput="mascara(this)"> <br>
+
+            <img src="img/imagem.jpg" alt="" id="professor"> 
+            <!--Rodapé-->
+            <footer>
+                <p style="text-align: center;">
+                    <a href="mailto:arthurvictorio007@gmail.com" class="direitos">Autor: Arthur</a>
+                    WBL Qualidade & Desenvolvimento LTDA <br>
+
+                </p>
+            </footer>
+            
+        </form>
+        
+
+    </fieldset>
+</body>
+</html>
